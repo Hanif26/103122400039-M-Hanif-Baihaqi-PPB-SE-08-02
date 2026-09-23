@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Form Pendaftaran Mahasewa</h1>
+
+    <div>
+        <form action="proses.php" method="POST">
+        <table border="1">
+            <tr>
+                <th>Nama</th><td><input type="text" name="nama" id="nama"></td>
+            </tr>
+            <tr>
+                <th>Email</th><td><input type="email" name="email" id="email"></td>
+            </tr>
+            <tr>
+                <th>password</th><td><input type="password" name="password" id="password"></td>
+            </tr>
+            <tr>
+                <th>Jenis Kelamin</th>
+                <td>
+                    <input type="radio" name="jenis_kelamin" id="laki-laki" value="Laki-laki">
+                    <label for="laki-laki">Laki-laki</label>
+                    <input type="radio" name="jenis_kelamin" id="perempuan" value="Perempuan">
+                    <label for="perempuan">Perempuan</label>
+                </td>
+            </tr>
+            <tr>
+                <th>Hoby</th><td><input type="text" name="hoby" id="hoby"></td>
+            </tr>
+            <tr>
+                <th>pendidikan</th><td><input type="text" name="pendidikan" id="pendidikan"></td>
+            </tr>
+            <tr>
+                <th>Kritik dan Saran</th>
+                <td>
+                    <textarea name="kritik_saran" id="kritik_saran" cols="25" rows="10"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="5" align="center">
+                    <button type="submit">Submit</button>
+                </td>
+            </tr>
+        </table>
+        </form>
+        
+    </div>
+</body>
+</html>
