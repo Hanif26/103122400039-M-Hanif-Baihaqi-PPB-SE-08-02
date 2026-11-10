@@ -1,6 +1,4 @@
-
 import 'dart:io';
-
 import 'package:camera/camera.dart';
 import 'package:flutter/material.dart';
 
@@ -28,10 +26,7 @@ class CameraApp extends StatelessWidget {
   }
 }
 
-// ==========================================
 // HALAMAN UTAMA
-// ==========================================
-
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
 
@@ -99,10 +94,8 @@ class HomePage extends StatelessWidget {
   }
 }
 
-// ==========================================
-// HALAMAN KAMERA
-// ==========================================
 
+// HALAMAN KAMERA
 class CameraPage extends StatefulWidget {
   const CameraPage({super.key});
 
@@ -268,10 +261,8 @@ class _CameraPageState extends State<CameraPage> {
   }
 }
 
-// ==========================================
-// HALAMAN HASIL FOTO
-// ==========================================
 
+// HALAMAN HASIL FOTO
 class ResultPage extends StatelessWidget {
   final String imagePath;
 
