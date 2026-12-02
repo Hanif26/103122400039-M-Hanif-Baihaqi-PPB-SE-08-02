@@ -1,1 +1,31 @@
+# macOS
 .DS_Store
+
+# Flutter / Dart
+**/.dart_tool/
+**/build/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/coverage/
+
+# IDE
+**/.idea/
+**/*.iml
+
+# Android generated files
+**/.gradle/
+**/local.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# iOS generated files
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/ephemeral/
+
+# macOS generated files
+**/macos/Flutter/ephemeral/
+
+**/macos/Flutter/GeneratedPluginRegistrant.swift

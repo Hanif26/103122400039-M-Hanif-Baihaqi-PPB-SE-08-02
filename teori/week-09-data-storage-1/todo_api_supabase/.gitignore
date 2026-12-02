@@ -1,0 +1,10 @@
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+*.iml
+pubspec.lock
+# Jangan commit key asli. Gunakan assets/.env.example sebagai template.
+assets/.env
